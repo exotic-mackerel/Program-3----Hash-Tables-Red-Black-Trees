@@ -8,9 +8,9 @@
 //       see the assignment handout for its definition).
 // State which one you implemented in the comment below.
 //
-// Name:
-// SDSU ID:
-// Variant implemented (standard RB or LLRB):
+// Name: Markelle Angelo Castro
+// SDSU ID: 133550388
+// Variant implemented (standard RB or LLRB): RB
 //
 // RULES
 //  - Do NOT change anything in the public section. The grader compiles
@@ -96,6 +96,7 @@ private:
     std::size_t size_ = 0;
 
     // Add your own private members below this line.
+    
 };
 
 #include "TreeMap.tpp"

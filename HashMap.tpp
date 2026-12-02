@@ -11,7 +11,7 @@ HashMap<V>::HashMap() : HashMap(DEFAULT_BUCKETS) {}
 
 template <class V>
 HashMap<V>::HashMap(std::size_t initialBuckets) { // Constructor
-    // TODO
+    //
     // Utilizes names from header file's private fields.
     buckets_.assign(initialBuckets, nullptr); // Creates the body of the hash map.
     size_ = 0; //size of hash map.
@@ -19,7 +19,7 @@ HashMap<V>::HashMap(std::size_t initialBuckets) { // Constructor
 
 template <class V>
 HashMap<V>::~HashMap() { // Deconstructor
-    // TODO
+    //
     // Goes through each item in the hash map
     for (int i = 0; i < buckets_.size(); i++)
     {
@@ -39,7 +39,7 @@ HashMap<V>::~HashMap() { // Deconstructor
 
 template <class V>
 bool HashMap<V>::put(const std::string& key, const V& value) {
-    // TODO
+    //
     int index = hashString(key) % buckets_.size(); // Creates the index at which the key is stored in
 
     // If the key being used already exists, the function will replace the value at that key.
@@ -72,7 +72,7 @@ bool HashMap<V>::put(const std::string& key, const V& value) {
 
 template <class V>
 std::optional<V> HashMap<V>::get(const std::string& key) const {
-    // TODO
+    //
     int index = hashString(key) % buckets_.size();
 
     Node* currentNode = buckets_[index];
@@ -91,7 +91,7 @@ std::optional<V> HashMap<V>::get(const std::string& key) const {
 
 template <class V>
 bool HashMap<V>::contains(const std::string& key) const {
-    // TODO
+    //
     int index = hashString(key) % buckets_.size();
 
     Node* currentNode = buckets_[index];
@@ -155,7 +155,7 @@ std::size_t HashMap<V>::bucketCount() const {
 
 template <class V>
 double HashMap<V>::loadFactor() const {
-    // TODO
+    //
     // Slightly longer program as casting in the expression yielded an error
     double tempSize = static_cast<double>(size_);
     double tempBucketSize = static_cast<double>(buckets_.size());
@@ -168,7 +168,7 @@ double HashMap<V>::loadFactor() const {
 
 template <class V>
 std::size_t HashMap<V>::longestChain() const {
-    // TODO
+    //
     std::size_t longestChain = 0;
 
     int count;
@@ -193,7 +193,7 @@ std::size_t HashMap<V>::longestChain() const {
 
 template <class V>
 std::size_t HashMap<V>::hashString(const std::string& s) {
-    // TODO: design your own hash function. Do not call std::hash.
+    //
     // Justify your choice in your report.
     std::size_t hash = 241; //random prime number
     for (int i = 0; i < s.length(); i++)
@@ -207,7 +207,7 @@ std::size_t HashMap<V>::hashString(const std::string& s) {
 
 template <class V>
 void HashMap<V>::rehash(std::size_t newBucketCount) {
-    // TODO
+    //
     if (newBucketCount < 1)
     {
         newBucketCount = 1;

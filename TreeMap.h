@@ -96,7 +96,14 @@ private:
     std::size_t size_ = 0;
 
     // Add your own private members below this line.
-    
+    static Node* insert(Node* h, const K& key, const V& value, bool& inserted);
+    static void destroy(Node* n);
+    static int heightOf(const Node* n);
+    static Node* rotateLeft(Node* h);
+    static Node* rotateRight(Node* h);
+    static void flipColors(Node* h);
+    static bool isRed(const Node* n);
+    static void collectKeys(const Node* n, std::vector<K>& out);
 };
 
 #include "TreeMap.tpp"

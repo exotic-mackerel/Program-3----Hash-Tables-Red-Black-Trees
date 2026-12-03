@@ -98,7 +98,7 @@ int main(int argc, char* argv[]) {
             if (keysInserted % 1000 == 0) // Prints the contents of one row every 1000 inserts
             {
                 // Prints "keysInserted, totalBuckets, loadFactor, longestChain"
-                out << keysInserted << ", " << testMap.bucketCount() << ", " << testMap.loadFactor() << ", " << testMap.longestChain() << "\n";
+                out << keysInserted << "," << testMap.bucketCount() << "," << testMap.loadFactor() << "," << testMap.longestChain() << "\n";
             }
         }
     }
@@ -139,12 +139,9 @@ int main(int argc, char* argv[]) {
         }
         // Prints an amount of keys and how many buckets have that amount of keys
         // If a buckets has no keys, it is skipped over
-        for (int i = 0; i < weakHashMax; i++)
+        for (int i = 0; i <= weakHashMax; i++)
         {
-            if (weakHashNumBuckets[i] > 0)
-            {
-                out << "weakHash: " << i << ", " << weakHashNumBuckets[i] << '\n';
-            }
+            out << "weak," << i << "," << weakHashNumBuckets[i] << '\n';
         }
 
         // Hash Map
@@ -170,13 +167,9 @@ int main(int argc, char* argv[]) {
             hashMapNumBuckets[num]++;
         }
         // Prints an amount of keys and how many buckets have that amount of keys
-        // If a buckets has no keys, it is skipped over
         for (int i = 0; i <= hashMapMax; i++)
         {
-            if (hashMapNumBuckets[i] > 0)
-            {
-                out << "hashMap: " << i << ", " << hashMapNumBuckets[i] << '\n';
-            }
+            out << "mine," << i << "," << hashMapNumBuckets[i] << '\n';
         }
     }
 
@@ -200,7 +193,7 @@ int main(int argc, char* argv[]) {
                 sortTree.put(j, j);
             }
             // Prints "n, sorted: height, height of perfect tree, max height of tree"
-            out << n << ", sorted: " << ", " << sortTree.height() << ", " << logn << ", " << maxHeight << "\n";
+            out << n << ",sorted," << sortTree.height() << "," << logn << "," << maxHeight << "\n";
 
             // b. random order using shuffledInts(seed, n);
             TreeMap<int, int> randTree;
@@ -211,7 +204,7 @@ int main(int argc, char* argv[]) {
                 randTree.put(shuffleOrder[j], shuffleOrder[j]);
             }
             // Prints "n, random: height, height of perfect tree, max height of tree"
-            out << n << ", random: " << ", " << randTree.height() << ", " << logn << ", " << maxHeight << "\n";
+            out << n << ",random," << randTree.height() << "," << logn << "," << maxHeight << "\n";
         }
     }
 
@@ -222,6 +215,9 @@ int main(int argc, char* argv[]) {
         std::ofstream out("timing.csv");
         out << "structure,operation,n,median_seconds\n";  // structure is "hash" or "tree"; operation is "put" or "get"
         //
+
+        // Some sort of stalling variable to keep times observable
+        volatile int stall = 0;
 
         // Hash Map
         std::vector<double> putHash, getHash;
@@ -248,6 +244,7 @@ int main(int argc, char* argv[]) {
                 {
                     num += testHash.get(key).value_or(0);
                 }
+                stall += num;
             }));
         }
 
@@ -255,9 +252,8 @@ int main(int argc, char* argv[]) {
         std::sort(putHash.begin(), putHash.end());
         std::sort(getHash.begin(), getHash.end());
 
-        out << "Hash Map" << "\n";
-        out << " put: " << ", " << N << ", " << putHash[1] << "\n";
-        out << " get: " << ", " << N << ", " << getHash[1] << "\n";
+        out << "hash,put," << N << "," << putHash[1] << "\n";
+        out << "hash,get," << N << "," << getHash[1] << "\n";
 
         // b. Tree Map
         std::vector<double> putTree, getTree;
@@ -284,6 +280,7 @@ int main(int argc, char* argv[]) {
                 {
                     num += testTree.get(key).value_or(0);
                 }
+                stall += num;
             }));
         }
 
@@ -291,10 +288,8 @@ int main(int argc, char* argv[]) {
         std::sort(putTree.begin(), putTree.end());
         std::sort(getTree.begin(), getTree.end());
 
-        out << "Tree Map" << "\n";
-        out << " put: " << "\n" << N << "\n" << putTree[1] << "\n";
-        out << " get: " << "\n" << N << "\n" << getTree[1] << "\n";
-
+        out << "tree,put," << N << "," << putTree[1] << "\n";
+        out << "tree,get," << N << "," << getTree[1] << "\n";
     }
 
     std::cout << "Wrote hash_growth.csv, hash_quality.csv, tree_height.csv, timing.csv\n";

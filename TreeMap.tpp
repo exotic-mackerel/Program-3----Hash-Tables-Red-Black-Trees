@@ -24,7 +24,6 @@ TreeMap<K, V>::Node* TreeMap<K, V>::insert(Node* currentNode, const K& key, cons
         return new Node{key, value, Color::Red, nullptr, nullptr};
     }
 
-
     // Checks each comparison case for the key
     // If the inputted key is less than the current node's key, call insert function starting at left child
     if (key < currentNode->key)
@@ -114,7 +113,7 @@ void TreeMap<K, V>::destroy(Node* currentNode)
 // Note: Identical code to height function
 // Reason: Needed for recursion
 template <std::totally_ordered K, class V>
-int TreeMap<K, V>::heightOf(const Node* currentNode)
+int TreeMap<K, V>::recursiveHeight(const Node* currentNode)
 {
     // Returns -1 if the tree is empty at the currentNode
     if (currentNode == nullptr)
@@ -122,9 +121,9 @@ int TreeMap<K, V>::heightOf(const Node* currentNode)
         return -1;
     }
 
-    // Calls heightOf for left and right subtrees of current node
-    int leftSide = heightOf(currentNode->left);
-    int rightSide = heightOf(currentNode->right);
+    // Calls recursiveHeight for left and right subtrees of current node
+    int leftSide = recursiveHeight(currentNode->left);
+    int rightSide = recursiveHeight(currentNode->right);
 
     // Returns the height of the larger subtree
     int height = 1; // Initialized to 1 as it's the minimum height that a non-empty tree can be
@@ -151,7 +150,7 @@ bool TreeMap<K, V>::isRed(const Node* currentNode)
 // Private helper for keys function
 // Reason: Better for recursion
 template <std::totally_ordered K, class V>
-void TreeMap<K, V>::collectKeys(const Node* currentNode, std::vector<K>& keys)
+void TreeMap<K, V>::recursiveKeys(const Node* currentNode, std::vector<K>& keys)
 {
     // Safety check. Ends program if currentNode is null
     if (currentNode == nullptr)
@@ -162,9 +161,9 @@ void TreeMap<K, V>::collectKeys(const Node* currentNode, std::vector<K>& keys)
     // Recursive algorithm
     // In-order traversal: Visits left subtree, current node, then right subtree
     // Each item visit is added to the inputted vector in ascending order
-    collectKeys(currentNode->left, keys);
+    recursiveKeys(currentNode->left, keys);
     keys.push_back(currentNode->key);
-    collectKeys(currentNode->right, keys);
+    recursiveKeys(currentNode->right, keys);
 }
 
 // public functions
@@ -266,17 +265,17 @@ int TreeMap<K, V>::height() const {
     }
 
     // Recursively check the left and right subtrees of the tree
-    int leftSide = heightOf(currentNode->left);
-    int rightSide = heightOf(currentNode->right);
+    int leftSide = recursiveHeight(currentNode->left);
+    int rightSide = recursiveHeight(currentNode->right);
 
     // Selects the height of the larger subtree and adds 1
     int height = 1; // Initialized to 1 as it's the minimum height that a non-empty tree can be
     if (leftSide > rightSide)
     {
-        height = leftSide;
+        height += leftSide;
     } else
     {
-        height = rightSide;
+        height += rightSide;
     }
 
     // Returns the full height of the tree
@@ -321,7 +320,7 @@ std::vector<K> TreeMap<K, V>::keys() const {
     //
     std::vector<K> allKeys; // New vector to store key values
     allKeys.reserve(size_); // Allocates memory space for key values
-    collectKeys(root_, allKeys); // Private helper, recursive in-order traversal to obtain all keys in ascending order
+    recursiveKeys(root_, allKeys); // Private helper, recursive in-order traversal to obtain all keys in ascending order
     return allKeys;
 }
 

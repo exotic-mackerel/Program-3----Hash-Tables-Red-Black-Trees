@@ -98,9 +98,9 @@ private:
     // Add your own private members below this line.
     static Node* insert(Node* currentNode, const K& key, const V& value, bool& checkInsert);
     static void destroy(Node* );
-    static int heightOf(const Node* );
+    static int recursiveHeight(const Node* );
     static bool isRed(const Node* currentNode);
-    static void collectKeys(const Node* currentNode, std::vector<K>& keys);
+    static void recursiveKeys(const Node* currentNode, std::vector<K>& keys);
 };
 
 #include "TreeMap.tpp"

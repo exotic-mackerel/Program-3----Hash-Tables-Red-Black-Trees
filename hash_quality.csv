@@ -1,411 +1,794 @@
 hash,chain_length,bucket_count
-weakHash: 0, 64930
-weakHash: 1, 9
-weakHash: 2, 5
-weakHash: 3, 3
-weakHash: 4, 3
-weakHash: 5, 1
-weakHash: 6, 6
-weakHash: 7, 1
-weakHash: 8, 1
-weakHash: 9, 3
-weakHash: 10, 2
-weakHash: 11, 2
-weakHash: 12, 3
-weakHash: 14, 2
-weakHash: 19, 1
-weakHash: 23, 2
-weakHash: 24, 2
-weakHash: 25, 1
-weakHash: 27, 2
-weakHash: 28, 1
-weakHash: 29, 1
-weakHash: 35, 2
-weakHash: 38, 1
-weakHash: 39, 1
-weakHash: 40, 2
-weakHash: 41, 1
-weakHash: 44, 1
-weakHash: 45, 1
-weakHash: 47, 1
-weakHash: 54, 1
-weakHash: 56, 1
-weakHash: 58, 4
-weakHash: 59, 3
-weakHash: 61, 3
-weakHash: 65, 1
-weakHash: 66, 2
-weakHash: 67, 1
-weakHash: 69, 1
-weakHash: 72, 2
-weakHash: 75, 1
-weakHash: 76, 1
-weakHash: 77, 1
-weakHash: 78, 1
-weakHash: 79, 3
-weakHash: 80, 4
-weakHash: 81, 2
-weakHash: 83, 1
-weakHash: 84, 1
-weakHash: 85, 1
-weakHash: 86, 1
-weakHash: 87, 2
-weakHash: 91, 3
-weakHash: 92, 2
-weakHash: 94, 2
-weakHash: 95, 1
-weakHash: 96, 1
-weakHash: 98, 2
-weakHash: 99, 1
-weakHash: 100, 3
-weakHash: 103, 1
-weakHash: 104, 1
-weakHash: 106, 2
-weakHash: 108, 1
-weakHash: 109, 1
-weakHash: 110, 3
-weakHash: 111, 1
-weakHash: 112, 2
-weakHash: 113, 2
-weakHash: 114, 1
-weakHash: 115, 1
-weakHash: 117, 1
-weakHash: 118, 1
-weakHash: 119, 3
-weakHash: 121, 1
-weakHash: 122, 1
-weakHash: 123, 4
-weakHash: 125, 1
-weakHash: 127, 2
-weakHash: 128, 3
-weakHash: 129, 2
-weakHash: 130, 2
-weakHash: 131, 2
-weakHash: 132, 1
-weakHash: 133, 3
-weakHash: 134, 1
-weakHash: 135, 3
-weakHash: 136, 1
-weakHash: 137, 2
-weakHash: 139, 4
-weakHash: 140, 1
-weakHash: 141, 2
-weakHash: 142, 2
-weakHash: 143, 1
-weakHash: 145, 2
-weakHash: 146, 1
-weakHash: 147, 1
-weakHash: 149, 2
-weakHash: 150, 2
-weakHash: 152, 2
-weakHash: 153, 1
-weakHash: 154, 1
-weakHash: 157, 1
-weakHash: 158, 3
-weakHash: 159, 1
-weakHash: 161, 1
-weakHash: 163, 2
-weakHash: 164, 2
-weakHash: 165, 2
-weakHash: 167, 2
-weakHash: 168, 3
-weakHash: 171, 1
-weakHash: 172, 1
-weakHash: 173, 2
-weakHash: 176, 2
-weakHash: 177, 2
-weakHash: 179, 1
-weakHash: 180, 1
-weakHash: 184, 2
-weakHash: 186, 2
-weakHash: 187, 1
-weakHash: 188, 2
-weakHash: 190, 1
-weakHash: 192, 1
-weakHash: 193, 1
-weakHash: 194, 2
-weakHash: 196, 1
-weakHash: 198, 1
-weakHash: 201, 1
-weakHash: 205, 3
-weakHash: 206, 1
-weakHash: 207, 1
-weakHash: 212, 1
-weakHash: 213, 1
-weakHash: 215, 1
-weakHash: 216, 1
-weakHash: 219, 2
-weakHash: 220, 4
-weakHash: 222, 3
-weakHash: 226, 1
-weakHash: 228, 2
-weakHash: 229, 1
-weakHash: 232, 3
-weakHash: 233, 1
-weakHash: 234, 1
-weakHash: 236, 1
-weakHash: 242, 2
-weakHash: 243, 1
-weakHash: 246, 1
-weakHash: 248, 1
-weakHash: 251, 1
-weakHash: 254, 3
-weakHash: 255, 1
-weakHash: 256, 1
-weakHash: 257, 1
-weakHash: 258, 1
-weakHash: 259, 2
-weakHash: 260, 3
-weakHash: 261, 1
-weakHash: 264, 1
-weakHash: 267, 2
-weakHash: 268, 1
-weakHash: 271, 1
-weakHash: 272, 1
-weakHash: 274, 1
-weakHash: 275, 3
-weakHash: 279, 1
-weakHash: 284, 1
-weakHash: 287, 2
-weakHash: 288, 1
-weakHash: 290, 2
-weakHash: 292, 1
-weakHash: 295, 1
-weakHash: 296, 2
-weakHash: 302, 1
-weakHash: 303, 1
-weakHash: 305, 1
-weakHash: 306, 2
-weakHash: 309, 1
-weakHash: 311, 2
-weakHash: 312, 1
-weakHash: 313, 2
-weakHash: 315, 2
-weakHash: 318, 1
-weakHash: 319, 2
-weakHash: 320, 1
-weakHash: 322, 2
-weakHash: 325, 1
-weakHash: 328, 1
-weakHash: 330, 1
-weakHash: 334, 1
-weakHash: 335, 2
-weakHash: 337, 1
-weakHash: 338, 1
-weakHash: 341, 1
-weakHash: 343, 1
-weakHash: 344, 3
-weakHash: 347, 1
-weakHash: 351, 1
-weakHash: 353, 1
-weakHash: 354, 2
-weakHash: 357, 2
-weakHash: 358, 2
-weakHash: 359, 1
-weakHash: 363, 1
-weakHash: 365, 1
-weakHash: 366, 1
-weakHash: 367, 1
-weakHash: 368, 1
-weakHash: 369, 2
-weakHash: 370, 1
-weakHash: 371, 1
-weakHash: 372, 1
-weakHash: 375, 2
-weakHash: 377, 1
-weakHash: 378, 1
-weakHash: 380, 1
-weakHash: 384, 1
-weakHash: 386, 1
-weakHash: 387, 1
-weakHash: 390, 1
-weakHash: 392, 1
-weakHash: 393, 1
-weakHash: 397, 1
-weakHash: 398, 1
-weakHash: 401, 1
-weakHash: 402, 2
-weakHash: 405, 1
-weakHash: 408, 1
-weakHash: 409, 1
-weakHash: 413, 1
-weakHash: 414, 1
-weakHash: 415, 1
-weakHash: 416, 2
-weakHash: 417, 3
-weakHash: 419, 1
-weakHash: 425, 1
-weakHash: 426, 3
-weakHash: 431, 1
-weakHash: 432, 3
-weakHash: 434, 1
-weakHash: 442, 1
-weakHash: 443, 1
-weakHash: 445, 1
-weakHash: 447, 1
-weakHash: 448, 2
-weakHash: 450, 1
-weakHash: 454, 1
-weakHash: 456, 2
-weakHash: 457, 1
-weakHash: 458, 1
-weakHash: 462, 1
-weakHash: 463, 1
-weakHash: 464, 2
-weakHash: 465, 1
-weakHash: 468, 1
-weakHash: 471, 1
-weakHash: 472, 1
-weakHash: 474, 1
-weakHash: 475, 1
-weakHash: 476, 3
-weakHash: 477, 1
-weakHash: 478, 2
-weakHash: 479, 1
-weakHash: 481, 1
-weakHash: 482, 1
-weakHash: 485, 1
-weakHash: 487, 1
-weakHash: 488, 1
-weakHash: 489, 1
-weakHash: 492, 1
-weakHash: 493, 2
-weakHash: 494, 1
-weakHash: 495, 2
-weakHash: 496, 1
-weakHash: 500, 1
-weakHash: 501, 2
-weakHash: 502, 1
-weakHash: 505, 1
-weakHash: 507, 1
-weakHash: 508, 1
-weakHash: 510, 1
-weakHash: 511, 1
-weakHash: 512, 1
-weakHash: 514, 2
-weakHash: 517, 1
-weakHash: 518, 2
-weakHash: 520, 2
-weakHash: 521, 2
-weakHash: 526, 2
-weakHash: 527, 1
-weakHash: 531, 1
-weakHash: 532, 1
-weakHash: 535, 1
-weakHash: 537, 3
-weakHash: 538, 1
-weakHash: 540, 2
-weakHash: 541, 1
-weakHash: 545, 1
-weakHash: 546, 1
-weakHash: 548, 1
-weakHash: 552, 1
-weakHash: 553, 2
-weakHash: 554, 2
-weakHash: 560, 3
-weakHash: 561, 1
-weakHash: 562, 1
-weakHash: 565, 1
-weakHash: 566, 2
-weakHash: 569, 1
-weakHash: 570, 1
-weakHash: 571, 2
-weakHash: 572, 1
-weakHash: 573, 1
-weakHash: 575, 2
-weakHash: 578, 1
-weakHash: 579, 1
-weakHash: 580, 2
-weakHash: 582, 1
-weakHash: 584, 1
-weakHash: 588, 1
-weakHash: 589, 1
-weakHash: 590, 5
-weakHash: 591, 2
-weakHash: 592, 2
-weakHash: 593, 2
-weakHash: 594, 1
-weakHash: 597, 1
-weakHash: 598, 1
-weakHash: 599, 4
-weakHash: 600, 1
-weakHash: 601, 3
-weakHash: 602, 3
-weakHash: 604, 1
-weakHash: 606, 3
-weakHash: 607, 2
-weakHash: 608, 3
-weakHash: 609, 1
-weakHash: 610, 2
-weakHash: 614, 3
-weakHash: 615, 2
-weakHash: 617, 1
-weakHash: 618, 3
-weakHash: 620, 1
-weakHash: 621, 2
-weakHash: 622, 1
-weakHash: 625, 2
-weakHash: 626, 1
-weakHash: 627, 1
-weakHash: 631, 1
-weakHash: 632, 1
-weakHash: 633, 3
-weakHash: 637, 2
-weakHash: 638, 1
-weakHash: 640, 1
-weakHash: 641, 2
-weakHash: 642, 1
-weakHash: 644, 1
-weakHash: 651, 1
-weakHash: 654, 1
-weakHash: 656, 1
-weakHash: 657, 1
-weakHash: 659, 2
-weakHash: 661, 1
-weakHash: 662, 1
-weakHash: 665, 1
-weakHash: 668, 2
-weakHash: 669, 3
-weakHash: 670, 1
-weakHash: 671, 2
-weakHash: 676, 1
-weakHash: 677, 1
-weakHash: 680, 2
-weakHash: 681, 3
-weakHash: 687, 1
-weakHash: 688, 1
-weakHash: 689, 1
-weakHash: 691, 1
-weakHash: 692, 1
-weakHash: 694, 1
-weakHash: 697, 1
-weakHash: 700, 2
-weakHash: 701, 1
-weakHash: 703, 1
-weakHash: 707, 1
-weakHash: 709, 1
-weakHash: 711, 1
-weakHash: 719, 1
-weakHash: 725, 1
-weakHash: 726, 1
-weakHash: 729, 1
-weakHash: 732, 1
-weakHash: 735, 1
-weakHash: 746, 1
-weakHash: 753, 1
-weakHash: 754, 1
-hashMap: 0, 3104
-hashMap: 1, 9450
-hashMap: 2, 14424
-hashMap: 3, 14645
-hashMap: 4, 11303
-hashMap: 5, 6735
-hashMap: 6, 3498
-hashMap: 7, 1515
-hashMap: 8, 597
-hashMap: 9, 180
-hashMap: 10, 59
-hashMap: 11, 17
-hashMap: 12, 4
-hashMap: 13, 4
-hashMap: 14, 1
+weak,0,64930
+weak,1,9
+weak,2,5
+weak,3,3
+weak,4,3
+weak,5,1
+weak,6,6
+weak,7,1
+weak,8,1
+weak,9,3
+weak,10,2
+weak,11,2
+weak,12,3
+weak,13,0
+weak,14,2
+weak,15,0
+weak,16,0
+weak,17,0
+weak,18,0
+weak,19,1
+weak,20,0
+weak,21,0
+weak,22,0
+weak,23,2
+weak,24,2
+weak,25,1
+weak,26,0
+weak,27,2
+weak,28,1
+weak,29,1
+weak,30,0
+weak,31,0
+weak,32,0
+weak,33,0
+weak,34,0
+weak,35,2
+weak,36,0
+weak,37,0
+weak,38,1
+weak,39,1
+weak,40,2
+weak,41,1
+weak,42,0
+weak,43,0
+weak,44,1
+weak,45,1
+weak,46,0
+weak,47,1
+weak,48,0
+weak,49,0
+weak,50,0
+weak,51,0
+weak,52,0
+weak,53,0
+weak,54,1
+weak,55,0
+weak,56,1
+weak,57,0
+weak,58,4
+weak,59,3
+weak,60,0
+weak,61,3
+weak,62,0
+weak,63,0
+weak,64,0
+weak,65,1
+weak,66,2
+weak,67,1
+weak,68,0
+weak,69,1
+weak,70,0
+weak,71,0
+weak,72,2
+weak,73,0
+weak,74,0
+weak,75,1
+weak,76,1
+weak,77,1
+weak,78,1
+weak,79,3
+weak,80,4
+weak,81,2
+weak,82,0
+weak,83,1
+weak,84,1
+weak,85,1
+weak,86,1
+weak,87,2
+weak,88,0
+weak,89,0
+weak,90,0
+weak,91,3
+weak,92,2
+weak,93,0
+weak,94,2
+weak,95,1
+weak,96,1
+weak,97,0
+weak,98,2
+weak,99,1
+weak,100,3
+weak,101,0
+weak,102,0
+weak,103,1
+weak,104,1
+weak,105,0
+weak,106,2
+weak,107,0
+weak,108,1
+weak,109,1
+weak,110,3
+weak,111,1
+weak,112,2
+weak,113,2
+weak,114,1
+weak,115,1
+weak,116,0
+weak,117,1
+weak,118,1
+weak,119,3
+weak,120,0
+weak,121,1
+weak,122,1
+weak,123,4
+weak,124,0
+weak,125,1
+weak,126,0
+weak,127,2
+weak,128,3
+weak,129,2
+weak,130,2
+weak,131,2
+weak,132,1
+weak,133,3
+weak,134,1
+weak,135,3
+weak,136,1
+weak,137,2
+weak,138,0
+weak,139,4
+weak,140,1
+weak,141,2
+weak,142,2
+weak,143,1
+weak,144,0
+weak,145,2
+weak,146,1
+weak,147,1
+weak,148,0
+weak,149,2
+weak,150,2
+weak,151,0
+weak,152,2
+weak,153,1
+weak,154,1
+weak,155,0
+weak,156,0
+weak,157,1
+weak,158,3
+weak,159,1
+weak,160,0
+weak,161,1
+weak,162,0
+weak,163,2
+weak,164,2
+weak,165,2
+weak,166,0
+weak,167,2
+weak,168,3
+weak,169,0
+weak,170,0
+weak,171,1
+weak,172,1
+weak,173,2
+weak,174,0
+weak,175,0
+weak,176,2
+weak,177,2
+weak,178,0
+weak,179,1
+weak,180,1
+weak,181,0
+weak,182,0
+weak,183,0
+weak,184,2
+weak,185,0
+weak,186,2
+weak,187,1
+weak,188,2
+weak,189,0
+weak,190,1
+weak,191,0
+weak,192,1
+weak,193,1
+weak,194,2
+weak,195,0
+weak,196,1
+weak,197,0
+weak,198,1
+weak,199,0
+weak,200,0
+weak,201,1
+weak,202,0
+weak,203,0
+weak,204,0
+weak,205,3
+weak,206,1
+weak,207,1
+weak,208,0
+weak,209,0
+weak,210,0
+weak,211,0
+weak,212,1
+weak,213,1
+weak,214,0
+weak,215,1
+weak,216,1
+weak,217,0
+weak,218,0
+weak,219,2
+weak,220,4
+weak,221,0
+weak,222,3
+weak,223,0
+weak,224,0
+weak,225,0
+weak,226,1
+weak,227,0
+weak,228,2
+weak,229,1
+weak,230,0
+weak,231,0
+weak,232,3
+weak,233,1
+weak,234,1
+weak,235,0
+weak,236,1
+weak,237,0
+weak,238,0
+weak,239,0
+weak,240,0
+weak,241,0
+weak,242,2
+weak,243,1
+weak,244,0
+weak,245,0
+weak,246,1
+weak,247,0
+weak,248,1
+weak,249,0
+weak,250,0
+weak,251,1
+weak,252,0
+weak,253,0
+weak,254,3
+weak,255,1
+weak,256,1
+weak,257,1
+weak,258,1
+weak,259,2
+weak,260,3
+weak,261,1
+weak,262,0
+weak,263,0
+weak,264,1
+weak,265,0
+weak,266,0
+weak,267,2
+weak,268,1
+weak,269,0
+weak,270,0
+weak,271,1
+weak,272,1
+weak,273,0
+weak,274,1
+weak,275,3
+weak,276,0
+weak,277,0
+weak,278,0
+weak,279,1
+weak,280,0
+weak,281,0
+weak,282,0
+weak,283,0
+weak,284,1
+weak,285,0
+weak,286,0
+weak,287,2
+weak,288,1
+weak,289,0
+weak,290,2
+weak,291,0
+weak,292,1
+weak,293,0
+weak,294,0
+weak,295,1
+weak,296,2
+weak,297,0
+weak,298,0
+weak,299,0
+weak,300,0
+weak,301,0
+weak,302,1
+weak,303,1
+weak,304,0
+weak,305,1
+weak,306,2
+weak,307,0
+weak,308,0
+weak,309,1
+weak,310,0
+weak,311,2
+weak,312,1
+weak,313,2
+weak,314,0
+weak,315,2
+weak,316,0
+weak,317,0
+weak,318,1
+weak,319,2
+weak,320,1
+weak,321,0
+weak,322,2
+weak,323,0
+weak,324,0
+weak,325,1
+weak,326,0
+weak,327,0
+weak,328,1
+weak,329,0
+weak,330,1
+weak,331,0
+weak,332,0
+weak,333,0
+weak,334,1
+weak,335,2
+weak,336,0
+weak,337,1
+weak,338,1
+weak,339,0
+weak,340,0
+weak,341,1
+weak,342,0
+weak,343,1
+weak,344,3
+weak,345,0
+weak,346,0
+weak,347,1
+weak,348,0
+weak,349,0
+weak,350,0
+weak,351,1
+weak,352,0
+weak,353,1
+weak,354,2
+weak,355,0
+weak,356,0
+weak,357,2
+weak,358,2
+weak,359,1
+weak,360,0
+weak,361,0
+weak,362,0
+weak,363,1
+weak,364,0
+weak,365,1
+weak,366,1
+weak,367,1
+weak,368,1
+weak,369,2
+weak,370,1
+weak,371,1
+weak,372,1
+weak,373,0
+weak,374,0
+weak,375,2
+weak,376,0
+weak,377,1
+weak,378,1
+weak,379,0
+weak,380,1
+weak,381,0
+weak,382,0
+weak,383,0
+weak,384,1
+weak,385,0
+weak,386,1
+weak,387,1
+weak,388,0
+weak,389,0
+weak,390,1
+weak,391,0
+weak,392,1
+weak,393,1
+weak,394,0
+weak,395,0
+weak,396,0
+weak,397,1
+weak,398,1
+weak,399,0
+weak,400,0
+weak,401,1
+weak,402,2
+weak,403,0
+weak,404,0
+weak,405,1
+weak,406,0
+weak,407,0
+weak,408,1
+weak,409,1
+weak,410,0
+weak,411,0
+weak,412,0
+weak,413,1
+weak,414,1
+weak,415,1
+weak,416,2
+weak,417,3
+weak,418,0
+weak,419,1
+weak,420,0
+weak,421,0
+weak,422,0
+weak,423,0
+weak,424,0
+weak,425,1
+weak,426,3
+weak,427,0
+weak,428,0
+weak,429,0
+weak,430,0
+weak,431,1
+weak,432,3
+weak,433,0
+weak,434,1
+weak,435,0
+weak,436,0
+weak,437,0
+weak,438,0
+weak,439,0
+weak,440,0
+weak,441,0
+weak,442,1
+weak,443,1
+weak,444,0
+weak,445,1
+weak,446,0
+weak,447,1
+weak,448,2
+weak,449,0
+weak,450,1
+weak,451,0
+weak,452,0
+weak,453,0
+weak,454,1
+weak,455,0
+weak,456,2
+weak,457,1
+weak,458,1
+weak,459,0
+weak,460,0
+weak,461,0
+weak,462,1
+weak,463,1
+weak,464,2
+weak,465,1
+weak,466,0
+weak,467,0
+weak,468,1
+weak,469,0
+weak,470,0
+weak,471,1
+weak,472,1
+weak,473,0
+weak,474,1
+weak,475,1
+weak,476,3
+weak,477,1
+weak,478,2
+weak,479,1
+weak,480,0
+weak,481,1
+weak,482,1
+weak,483,0
+weak,484,0
+weak,485,1
+weak,486,0
+weak,487,1
+weak,488,1
+weak,489,1
+weak,490,0
+weak,491,0
+weak,492,1
+weak,493,2
+weak,494,1
+weak,495,2
+weak,496,1
+weak,497,0
+weak,498,0
+weak,499,0
+weak,500,1
+weak,501,2
+weak,502,1
+weak,503,0
+weak,504,0
+weak,505,1
+weak,506,0
+weak,507,1
+weak,508,1
+weak,509,0
+weak,510,1
+weak,511,1
+weak,512,1
+weak,513,0
+weak,514,2
+weak,515,0
+weak,516,0
+weak,517,1
+weak,518,2
+weak,519,0
+weak,520,2
+weak,521,2
+weak,522,0
+weak,523,0
+weak,524,0
+weak,525,0
+weak,526,2
+weak,527,1
+weak,528,0
+weak,529,0
+weak,530,0
+weak,531,1
+weak,532,1
+weak,533,0
+weak,534,0
+weak,535,1
+weak,536,0
+weak,537,3
+weak,538,1
+weak,539,0
+weak,540,2
+weak,541,1
+weak,542,0
+weak,543,0
+weak,544,0
+weak,545,1
+weak,546,1
+weak,547,0
+weak,548,1
+weak,549,0
+weak,550,0
+weak,551,0
+weak,552,1
+weak,553,2
+weak,554,2
+weak,555,0
+weak,556,0
+weak,557,0
+weak,558,0
+weak,559,0
+weak,560,3
+weak,561,1
+weak,562,1
+weak,563,0
+weak,564,0
+weak,565,1
+weak,566,2
+weak,567,0
+weak,568,0
+weak,569,1
+weak,570,1
+weak,571,2
+weak,572,1
+weak,573,1
+weak,574,0
+weak,575,2
+weak,576,0
+weak,577,0
+weak,578,1
+weak,579,1
+weak,580,2
+weak,581,0
+weak,582,1
+weak,583,0
+weak,584,1
+weak,585,0
+weak,586,0
+weak,587,0
+weak,588,1
+weak,589,1
+weak,590,5
+weak,591,2
+weak,592,2
+weak,593,2
+weak,594,1
+weak,595,0
+weak,596,0
+weak,597,1
+weak,598,1
+weak,599,4
+weak,600,1
+weak,601,3
+weak,602,3
+weak,603,0
+weak,604,1
+weak,605,0
+weak,606,3
+weak,607,2
+weak,608,3
+weak,609,1
+weak,610,2
+weak,611,0
+weak,612,0
+weak,613,0
+weak,614,3
+weak,615,2
+weak,616,0
+weak,617,1
+weak,618,3
+weak,619,0
+weak,620,1
+weak,621,2
+weak,622,1
+weak,623,0
+weak,624,0
+weak,625,2
+weak,626,1
+weak,627,1
+weak,628,0
+weak,629,0
+weak,630,0
+weak,631,1
+weak,632,1
+weak,633,3
+weak,634,0
+weak,635,0
+weak,636,0
+weak,637,2
+weak,638,1
+weak,639,0
+weak,640,1
+weak,641,2
+weak,642,1
+weak,643,0
+weak,644,1
+weak,645,0
+weak,646,0
+weak,647,0
+weak,648,0
+weak,649,0
+weak,650,0
+weak,651,1
+weak,652,0
+weak,653,0
+weak,654,1
+weak,655,0
+weak,656,1
+weak,657,1
+weak,658,0
+weak,659,2
+weak,660,0
+weak,661,1
+weak,662,1
+weak,663,0
+weak,664,0
+weak,665,1
+weak,666,0
+weak,667,0
+weak,668,2
+weak,669,3
+weak,670,1
+weak,671,2
+weak,672,0
+weak,673,0
+weak,674,0
+weak,675,0
+weak,676,1
+weak,677,1
+weak,678,0
+weak,679,0
+weak,680,2
+weak,681,3
+weak,682,0
+weak,683,0
+weak,684,0
+weak,685,0
+weak,686,0
+weak,687,1
+weak,688,1
+weak,689,1
+weak,690,0
+weak,691,1
+weak,692,1
+weak,693,0
+weak,694,1
+weak,695,0
+weak,696,0
+weak,697,1
+weak,698,0
+weak,699,0
+weak,700,2
+weak,701,1
+weak,702,0
+weak,703,1
+weak,704,0
+weak,705,0
+weak,706,0
+weak,707,1
+weak,708,0
+weak,709,1
+weak,710,0
+weak,711,1
+weak,712,0
+weak,713,0
+weak,714,0
+weak,715,0
+weak,716,0
+weak,717,0
+weak,718,0
+weak,719,1
+weak,720,0
+weak,721,0
+weak,722,0
+weak,723,0
+weak,724,0
+weak,725,1
+weak,726,1
+weak,727,0
+weak,728,0
+weak,729,1
+weak,730,0
+weak,731,0
+weak,732,1
+weak,733,0
+weak,734,0
+weak,735,1
+weak,736,0
+weak,737,0
+weak,738,0
+weak,739,0
+weak,740,0
+weak,741,0
+weak,742,0
+weak,743,0
+weak,744,0
+weak,745,0
+weak,746,1
+weak,747,0
+weak,748,0
+weak,749,0
+weak,750,0
+weak,751,0
+weak,752,0
+weak,753,1
+weak,754,1
+weak,755,0
+weak,756,0
+weak,757,0
+weak,758,0
+weak,759,0
+weak,760,0
+weak,761,0
+weak,762,0
+weak,763,0
+weak,764,0
+weak,765,0
+weak,766,0
+weak,767,0
+weak,768,0
+weak,769,0
+weak,770,0
+weak,771,0
+weak,772,0
+weak,773,0
+weak,774,0
+weak,775,0
+weak,776,0
+weak,777,1
+mine,0,3104
+mine,1,9450
+mine,2,14424
+mine,3,14645
+mine,4,11303
+mine,5,6735
+mine,6,3498
+mine,7,1515
+mine,8,597
+mine,9,180
+mine,10,59
+mine,11,17
+mine,12,4
+mine,13,4
+mine,14,1

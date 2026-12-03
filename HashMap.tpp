@@ -54,11 +54,17 @@ bool HashMap<V>::put(const std::string& key, const V& value) {
         currentNode = currentNode->next;
     }
 
-    // Checks if new data will make load factor > 2.0. If so, resize
-    // if the new size is twice as big or bigger than buckets_.size(), then load factor will be at least 2.0
-    if (size_ + 1 > 2 * buckets_.size())
+    // Resize if new data will make load factor >= 70%
+    // Just doing (size_ + 1) / buckets_.size() would yield 0 as size_ and buckets_.size() are integers
+    if (10 * (size_ + 1) >= 7 * buckets_.size())
     {
-        rehash(buckets_.size() * 1.6); // Only increase by 1.6 to save memory space
+        if (buckets_.size() == 1) // If the size is only 1, immediately rehash with a size of 3.
+        {
+            rehash(3);
+        } else // Multiply the hash map size by 1.7
+        {
+            rehash(buckets_.size() * 1.7);
+        }
         index = hashString(key) % buckets_.size(); // Calculates an index with the rehashed map
     }
 
@@ -216,7 +222,6 @@ std::size_t HashMap<V>::hashString(const std::string& s) {
         char c = s[i];
         hash = hash * 29 + c; //first prime number after 26 (number of letters in alphabet)
     }
-
     return hash;
 }
 

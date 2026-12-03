@@ -10,7 +10,7 @@
 //
 // Name: Markelle Angelo Castro
 // SDSU ID: 133550388
-// Variant implemented (standard RB or LLRB): RB
+// Variant implemented (standard RB or LLRB): LLRB
 //
 // RULES
 //  - Do NOT change anything in the public section. The grader compiles
@@ -96,14 +96,11 @@ private:
     std::size_t size_ = 0;
 
     // Add your own private members below this line.
-    static Node* insert(Node* h, const K& key, const V& value, bool& inserted);
-    static void destroy(Node* n);
-    static int heightOf(const Node* n);
-    static Node* rotateLeft(Node* h);
-    static Node* rotateRight(Node* h);
-    static void flipColors(Node* h);
-    static bool isRed(const Node* n);
-    static void collectKeys(const Node* n, std::vector<K>& out);
+    static Node* insert(Node* currentNode, const K& key, const V& value, bool& checkInsert);
+    static void destroy(Node* );
+    static int heightOf(const Node* );
+    static bool isRed(const Node* currentNode);
+    static void collectKeys(const Node* currentNode, std::vector<K>& keys);
 };
 
 #include "TreeMap.tpp"

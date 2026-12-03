@@ -1,7 +1,7 @@
 // experiment.cpp -- measurements for Part C.
 //
-// Name:
-// SDSU ID:
+// Name: Markelle Angelo Castro
+// SDSU ID: 133550388
 //
 // Build:  make experiment
 // Run:    ./experiment <your SDSU ID>

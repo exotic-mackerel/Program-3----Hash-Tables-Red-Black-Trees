@@ -193,6 +193,7 @@ std::size_t HashMap<V>::longestChain() const {
         while (currentNode != nullptr)
         {
             count++;
+            currentNode = currentNode->next;
         }
 
         // If the currently counted chain is longer than the current longest chain, replace the longest chain with the current one

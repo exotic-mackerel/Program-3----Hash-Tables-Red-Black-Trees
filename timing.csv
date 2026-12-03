@@ -1,0 +1,11 @@
+structure,operation,n,median_seconds
+Hash Map
+ put: , 200000, 0.0461224
+ get: , 200000, 3e-08
+Tree Map
+ put: 
+200000
+0.13583
+ get: 
+200000
+3e-08
